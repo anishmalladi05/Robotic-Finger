@@ -2,6 +2,10 @@
 
 A fully 3D printed robotic finger and the first step toward a full robotic hand. Pulling the cord curls the finger closed, and the TPU joints spring it back open when you let go. The PLA segments and TPU joints come off the printer as one part, so there is nothing to assemble.
 
+## Demo
+
+[Watch the demo video](Finger-Demo.mp4)
+
 ## How it works
 
 - **Segments (PLA):** the rigid "bones" of the finger.
